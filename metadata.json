@@ -1,0 +1,6 @@
+{
+  "name": "Daylog",
+  "description": "A calm, private calorie and workout tracker with offline local storage, canonical unit conversions, and progress charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
